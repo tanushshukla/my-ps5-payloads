@@ -506,6 +506,20 @@
       "author": "igorwojda",
       "source": "https://github.com/igorwojda/ps5-disk-space-alalizer",
       "details_url": "https://github.com/igorwojda/ps5-disk-space-alalizer/releases/tag/v1.0.0-beta1"
+    },
+    {
+      "id": "aniketoshen",
+      "name": "AniketosHEN",
+      "filename": "AniketosHEN.elf",
+      "url": "https://git.etawen.dev/Alex0/AniketosHEN/releases/download/v0.04v/AniketosHEN.elf",
+      "description": "PS5 homebrew enabler hosted on a self-hosted Git server. WARNING: system-level payload; verify firmware compatibility and avoid conflicting resident HEN services. SHA-256 calculated from a user-supplied ELF; upstream binary and release date could not be independently verified.",
+      "version": "v0.04v",
+      "last_update": "2026-11-29",
+      "category": "System & Jailbreak",
+      "checksum": "0ee11c770aa561d5ee9f1b84db78141e0cfb61da7735b63ef707d71751064f42",
+      "author": "Alex0",
+      "source": "https://git.etawen.dev/Alex0/AniketosHEN/",
+      "details_url": "https://git.etawen.dev/Alex0/AniketosHEN/releases/tag/v0.04v"
     }
   ]
 }
