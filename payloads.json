@@ -440,13 +440,13 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.3.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.3/ps5cleanup_v1.3.elf",
+      "filename": "ps5cleanup_v1.4.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
       "description": "PS5 cleanup utility for jailbroken consoles to review and selectively delete games, apps, saves, trophies, captures and leftovers, or perform a full cleanup. Starts in non-deleting test mode; actual deletion requires disabling test mode and explicit confirmation. WARNING: deletion is irreversible; back up important data and protect jailbreak entry points. Upstream warns against using PS5 Safe Mode Rebuild Database, which can remove installed PS4 fake-PKG games. Tested by developer on PS5 Pro firmware 12.00; other models/firmwares not confirmed.",
-      "version": "v1.3",
-      "last_update": "2026-11-22",
+      "version": "v1.4",
+      "last_update": "2026-11-28",
       "category": "Utilities & Tools",
-      "checksum": "4ea4a3f9cdef2ecf1760c443d1b77c9196cfbf704b2f60f604ac00fa0663418b",
+      "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
       "author": "xXBneutzerNameXx",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "details_url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/tag/v1.0.10"
