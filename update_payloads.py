@@ -52,6 +52,7 @@ SOURCES = {
     "titan-core": ("devchmod/TITAN-CORE", r"TITAN-CORE-v[\da-z._-]+\.elf"),
     "disk-space-analyzer": ("igorwojda/ps5-disk-space-alalizer", r"disk-space-analyzer\.elf"),
     "vi-patch": ("ZiZc3/VI-Patch", r"vi-patch\.elf"),
+    "ps5debug-ng": ("Pharaoh2k/ps5debug-NG", r"ps5debug-NG_v[\da-z._-]+\.elf"),
 }
 PS_CLOUD_REPOSITORY = "bc160201983/ps5-cloud-save"
 PRERELEASE_SOURCES = {"ps5-nzb-downloader", "shadowkraken"}
