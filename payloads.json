@@ -520,6 +520,20 @@
       "author": "Alex0",
       "source": "https://git.etawen.dev/Alex0/AniketosHEN/",
       "details_url": "https://git.etawen.dev/Alex0/AniketosHEN/releases/tag/v0.04v"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7/vi-patch.elf",
+      "description": "Game-specific PS5 payload for Grand Theft Auto VI, title PPSA38500, game versions 01.002.001 and 01.002.002. Optional FPS/resolution, weather, FOV, graphics, ultrawide and other patches; defaults to 60 FPS and weather fix. Load ELF before starting the game. WARNING: Never combine the VI-Patch ELF with VI-Patch XML or other conflicting patches; use one method only. Requires compatible jailbroken PS5 and ELF loader. 40 FPS mode needs 120 Hz output, and some options are experimental or mutually exclusive.",
+      "version": "v1.7",
+      "last_update": "2026-11-29",
+      "category": "Utilities & Tools",
+      "checksum": "86e7ee2217b0e78788663be3e9a4bd89e9e9f53b318d648cbf37a4914f749e81",
+      "author": "ZiZc3",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "details_url": "https://github.com/ZiZc3/VI-Patch/releases/tag/v1.7"
     }
   ]
 }
