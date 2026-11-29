@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (37 ELF entries)
+## Included payloads (38 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -56,6 +56,7 @@ All download links in [payloads.json](payloads.json) point directly to official 
 - [TITAN CORE](https://github.com/devchmod/TITAN-CORE) — `TITAN-CORE-v1.0.elf`; PS5 debug-FPKG mounting, USB/extended-drive installer, diagnostics and web UI on port 8097. **Bundles kstuff-lite 1.11 and ShadowMountPlus 1.7beta10: disable separate autoload entries for those services before launching.** Requires jailbreak/ELF loader; v1.0 has not had a new PS5 hardware compatibility playtest, and in-app update/restart is not yet hardware verified. Back up important data; retail/encrypted PKGs are unsupported.
 - [Disk Space Analyzer for PS5](https://github.com/igorwojda/ps5-disk-space-alalizer) — `disk-space-analyzer.elf`; beta utility to scan internal, M.2 and USB storage, inspect game/folder sizes and preview selective cleanup. Requires an ELF loader; Media tile and local web UI on port 8833. **Back up important data and review selections: cleanup can permanently delete files.**
 - [AniketosHEN](https://git.etawen.dev/Alex0/AniketosHEN/) — `AniketosHEN.elf`, v0.04v; system-level homebrew enabler. **Verify firmware compatibility and avoid conflicting resident HEN services.** Checksum calculated from a supplied ELF; upstream binary and release date not independently verified. Manually tracked (self-hosted release server).
+- [VI-Patch](https://github.com/ZiZc3/VI-Patch) — `vi-patch.elf`; game-specific GTA VI patch payload for `PPSA38500`, game versions `01.002.001` and `01.002.002`; optional FPS, weather, graphics, FOV and ultrawide changes. Load before starting the game; 60 FPS and Weather fix are on by default. **Do not combine the ELF with VI-Patch XML or conflicting game patches.** Some options are experimental, mutually exclusive, or require forced 120 Hz output.
 
 **Payload Manager catalog entries are not safety endorsements.** Some ELFs install or support separate home-screen applications, some are experimental, and others are only appropriate as jailbreak bootstrap components. Read upstream instructions and verify console/firmware compatibility.
 
