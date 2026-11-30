@@ -594,13 +594,13 @@
     {
       "id": "gtavi-unlockfps",
       "name": "GTA VI FPS Unlocker",
-      "filename": "GTAVI.UnlockFPS_v1.18.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
+      "filename": "GTAVI.UnlockFPS_v1.20.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf",
       "description": "Native FPS unlock for base PS5 and Pro; check game build and firmware; increased load and experimental options.",
-      "version": "v1.18",
-      "last_update": "2026-11-28",
+      "version": "v1.20",
+      "last_update": "2026-11-30",
       "category": "Utilities & Tools",
-      "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
+      "checksum": "62458e07ec2dc84de3fd5aaa96cfa749a0d281f5bdcc1fd60e492db8cbfe88b6",
       "author": "HSgod",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "details_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases"
