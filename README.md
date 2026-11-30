@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (44 ELF entries)
+## Included payloads (45 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -71,6 +71,10 @@ All download links in [payloads.json](payloads.json) point directly to official 
 - [LPZ Framegen](https://github.com/Lilpez/LPZ-Framegen/releases) — `lpz_framegen.elf`; Base PS5 GTA VI frame generation; do not combine with FPS unlockers; HDR frame generation unsupported.
 
 **Compatibility and safety:** Swordpdf v0.2 documents PS5 Pro 13.00 (tested), 11.60 (flicker and FPS drops), and base PS5 11.40 (with the memory patch); base 13.60 is unsupported. The required legally obtained DLL goes in `/data/ps5-lsfg/Lossless.dll`. Game fingerprint checks may reject incompatible backports; consult upstream for PSSR-off requirements. Avoid rest mode; closing the game can cause suspend timeout. HSgod and LPZ are game-build-specific; do not assume firmware or backport compatibility. Do not stack frame-generation or FPS-unlock payloads. Back up saves and read upstream documentation before launching.
+
+### Kstuff-ng (Beta)
+
+- [EchoStretch Kstuff-ng v1.00](https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.00) — `kstuff.elf`. Upstream claims firmware 1.00–13.60, including new FPKG support on 12.00–13.60. GitHub marks this as a regular release, but the developer labels it Beta. Experimental system-level jailbreak component; verify firmware, loader and bootstrap compatibility, back up saves, and do not load alongside another Kstuff implementation or a bundle containing Kstuff. Not an ordinary application payload. Automatic updates follow official non-prerelease GitHub releases; these may still be developer-labelled beta builds.
 
 ## Automatic updates
 

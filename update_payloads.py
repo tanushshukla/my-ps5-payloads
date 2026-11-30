@@ -58,6 +58,7 @@ SOURCES = {
     "mvfg-baseps5": ("Swordpdf/ps5-mvfg", r"baseps5\.elf"),
     "gtavi-unlockfps": ("HSgod/ps5-fpsunlocker-gta6", r"GTAVI\.UnlockFPS_v\d+(?:\.\d+)+\.elf"),
     "lpz-framegen": ("Lilpez/LPZ-Framegen", r"lpz_framegen\.elf"),
+    "kstuff-ng": ("EchoStretch/kstuff-ng", r"kstuff\.elf"),
 }
 PS_CLOUD_REPOSITORY = "bc160201983/ps5-cloud-save"
 PRERELEASE_SOURCES = {"ps5-nzb-downloader", "shadowkraken"}

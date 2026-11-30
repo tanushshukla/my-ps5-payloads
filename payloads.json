@@ -618,6 +618,20 @@
       "author": "Lilpez",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
       "details_url": "https://github.com/Lilpez/LPZ-Framegen/releases"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "Kstuff-ng (Beta)",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "description": "Experimental system-level Kstuff redesign. Upstream claims firmware 1.00–13.60, with FPKG support added for 12.00–13.60. Requires compatible jailbreak and loader; do not load alongside another Kstuff implementation or a bundle containing Kstuff. Back up saves; verify firmware and bootstrap compatibility before use.",
+      "version": "v1.00",
+      "last_update": "2026-11-30",
+      "category": "System & Jailbreak",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.00"
     }
   ]
 }
