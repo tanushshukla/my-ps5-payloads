@@ -53,6 +53,11 @@ SOURCES = {
     "disk-space-analyzer": ("igorwojda/ps5-disk-space-alalizer", r"disk-space-analyzer\.elf"),
     "vi-patch": ("ZiZc3/VI-Patch", r"vi-patch\.elf"),
     "ps5debug-ng": ("Pharaoh2k/ps5debug-NG", r"ps5debug-NG_v[\da-z._-]+\.elf"),
+    "mvfg-lsfg60": ("Swordpdf/ps5-mvfg", r"lsfg60\.elf"),
+    "mvfg120": ("Swordpdf/ps5-mvfg", r"mvfg120\.elf"),
+    "mvfg-baseps5": ("Swordpdf/ps5-mvfg", r"baseps5\.elf"),
+    "gtavi-unlockfps": ("HSgod/ps5-fpsunlocker-gta6", r"GTAVI\.UnlockFPS_v\d+(?:\.\d+)+\.elf"),
+    "lpz-framegen": ("Lilpez/LPZ-Framegen", r"lpz_framegen\.elf"),
 }
 PS_CLOUD_REPOSITORY = "bc160201983/ps5-cloud-save"
 PRERELEASE_SOURCES = {"ps5-nzb-downloader", "shadowkraken"}

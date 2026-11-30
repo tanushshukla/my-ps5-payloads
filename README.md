@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (39 ELF entries)
+## Included payloads (44 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -60,6 +60,17 @@ All download links in [payloads.json](payloads.json) point directly to official 
 - [ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG) — versioned `ps5debug-NG_v*.elf`; advanced TCP debugger for jailbroken PS5 with process/kernel memory access, scans, breakpoints and ELF injection. Supports explicitly recognised firmware versions 3.xx–13.60; check [upstream support table](https://github.com/Pharaoh2k/ps5debug-NG#supported-firmwares). **Danger: writing process/kernel memory can crash games or the console or corrupt data. Limit debug connections to a trusted isolated LAN and back up important data.**
 
 **Payload Manager catalog entries are not safety endorsements.** Some ELFs install or support separate home-screen applications, some are experimental, and others are only appropriate as jailbreak bootstrap components. Read upstream instructions and verify console/firmware compatibility.
+
+
+### GTA VI performance and frame generation
+
+- [Swordpdf LSFG 60](https://github.com/Swordpdf/ps5-mvfg/releases) — `lsfg60.elf`; PS5 Pro 30 to 60 FPS; SDR only; requires own Lossless.dll 3.2.2.0.
+- [Swordpdf MVFG 120](https://github.com/Swordpdf/ps5-mvfg/releases) — `mvfg120.elf`; PS5 Pro 40 to 120 FPS; HDR supported; requires 40 FPS patch, 120 Hz and own Lossless.dll.
+- [Swordpdf MVFG Base PS5](https://github.com/Swordpdf/ps5-mvfg/releases) — `baseps5.elf`; Base PS5 frame generation; requires GPU memory patch, 40 FPS patch, 120 Hz and own Lossless.dll; 13.60 unsupported.
+- [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6/releases) — `GTAVI.UnlockFPS_v1.18.elf`; Native FPS unlock for base PS5 and Pro; check game build and firmware; increased load and experimental options.
+- [LPZ Framegen](https://github.com/Lilpez/LPZ-Framegen/releases) — `lpz_framegen.elf`; Base PS5 GTA VI frame generation; do not combine with FPS unlockers; HDR frame generation unsupported.
+
+**Compatibility and safety:** Swordpdf v0.2 documents PS5 Pro 13.00 (tested), 11.60 (flicker and FPS drops), and base PS5 11.40 (with the memory patch); base 13.60 is unsupported. The required legally obtained DLL goes in `/data/ps5-lsfg/Lossless.dll`. Game fingerprint checks may reject incompatible backports; consult upstream for PSSR-off requirements. Avoid rest mode; closing the game can cause suspend timeout. HSgod and LPZ are game-build-specific; do not assume firmware or backport compatibility. Do not stack frame-generation or FPS-unlock payloads. Back up saves and read upstream documentation before launching.
 
 ## Automatic updates
 
