@@ -632,6 +632,20 @@
       "author": "EchoStretch",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "details_url": "https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.00"
+    },
+    {
+      "id": "haul",
+      "name": "Haul",
+      "filename": "haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.3.0/haul.elf",
+      "description": "Public beta PS5 game and file manager for internal, M.2, extended and USB storage, with package metadata, controller navigation, pinned destinations and safer file moves. Warns before moving loader-registered games. Back up important data before moving files; moving registered games may affect launchability. Requires a compatible jailbroken PS5 and ELF loader.",
+      "version": "v0.3.0",
+      "last_update": "2026-12-05",
+      "category": "Utilities & Tools",
+      "checksum": "2df34d5eb72ef98fddcdcd1a66232aa49c81c2844d9c201047951b7fe8287cc0",
+      "author": "Dang3rZone",
+      "source": "https://github.com/Dang3rZone/Haul",
+      "details_url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.3.0"
     }
   ]
 }
