@@ -646,6 +646,20 @@
       "author": "Dang3rZone",
       "source": "https://github.com/Dang3rZone/Haul",
       "details_url": "https://github.com/Dang3rZone/Haul/releases/tag/v0.3.0"
+    },
+    {
+      "id": "onionhen-ng",
+      "name": "OnionHEN-NG",
+      "filename": "OnionHEN.elf",
+      "url": "https://github.com/kadorna1/onionHEN-NG/releases/download/1.0.0-h4/OnionHEN.elf",
+      "description": "All-in-one PS5 HEN and Toolbox with XML game patches and cheats, HFR/VRR 120 Hz controls, file browser/payload manager and experimental SPRX support. Hotfix 4 embeds kstuff-ng v1.04 (upstream claims PS5 firmware 1.00–13.60); requires an existing compatible jailbreak/kernel exploit and ELF loading method. On cold boot, load only OnionHEN.elf: elfldr-ps5.elf and kstuff.elf are optional fallbacks. Do not run together with etaHEN, CheatRunner, PHU Tools, YonCore or Kylin Core; plugins must use OnionHEN API v0.0.3. Experimental system-level patches can cause instability; verify firmware and back up saves.",
+      "version": "1.0.0-h4",
+      "last_update": "2026-12-05",
+      "category": "Utilities & Tools",
+      "checksum": "3b513ee678b3dd6f94a8a584dc742a895f1c58cb7d4bb2f4b758347b2c2fb51d",
+      "author": "kadorna1",
+      "source": "https://github.com/kadorna1/onionHEN-NG",
+      "details_url": "https://github.com/kadorna1/onionHEN-NG/releases/tag/1.0.0-h4"
     }
   ]
 }
