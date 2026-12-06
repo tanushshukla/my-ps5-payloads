@@ -660,6 +660,20 @@
       "author": "kadorna1",
       "source": "https://github.com/kadorna1/onionHEN-NG",
       "details_url": "https://github.com/kadorna1/onionHEN-NG/releases/tag/1.0.0-h4"
+    },
+    {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.2/PSWloader.elf",
+      "description": "Native Windows 11 boot payload for compatible jailbroken PS5 Fat, Slim and Pro systems: starts custom UEFI firmware and Windows on a separate internal M.2 SSD or USB drive, not a virtual machine. Requires a Payload Manager, official Windows 11 ISO and matching PSWloader Install-Files ZIP; ELF alone does not install Windows. Requires Windows 11 Pro, Enterprise or Education (not Home), separate Windows installation target, HDMI display and USB keyboard. PSWloader v1.2 or earlier to v1.3 requires a fresh Windows installation: back up files first. Avoid deleting or modifying GameOS reserved partitions when installing; verify console firmware support and read upstream installation guide. Do not run with kstuff or etaHEN already active. Only stable GitHub releases are tracked.",
+      "version": "v1.3.2",
+      "last_update": "2026-12-03",
+      "category": "Utilities & Tools",
+      "checksum": "2c94d8f0c3e4539cec5d895d01720bbb919cda58bcad7bcb038fc2315113c876",
+      "author": "mr-Native",
+      "source": "https://github.com/mr-Native/PSWloader",
+      "details_url": "https://github.com/mr-Native/PSWloader/releases/tag/v1.3.2"
     }
   ]
 }
