@@ -344,14 +344,14 @@
       "name": "PS4Mount",
       "filename": "ps4mount.elf",
       "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
-      "description": "Mount PS4 fake PKG games from an exFAT USB drive on a jailbroken PS5 without installing the game packages to internal storage. Requires fPKG-capable jailbreak (for example etaHEN with kstuff), suitable ELF loader and access to kernel logs. Experimental; can trigger database-corruption/rebuild warnings on some firmware. Back up saves; read official instructions before use. Web panel on port 8770 has no password; use only on a trusted LAN.",
+      "description": "Mount PS4 fake PKG games from exFAT USB on a compatible jailbroken PS5 without installing game packages internally. v0.8.0 uses packages in their original folders; kernel logging is optional. Requires fPKG support and ELF loader. WARNING: database corruption/rebuild prompts remain possible. Never enter rest mode while PS4Mount is running: system software corruption may require a reinstall that erases all console data. Disable automatic rest mode, back up saves, and stop PS4Mount before rest mode. Unauthenticated web panel on port 8770: trusted LAN only.",
       "version": "v0.8.0",
       "last_update": "2026-11-13",
       "category": "Utilities & Tools",
       "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
       "author": "gasb07",
       "source": "https://github.com/gasb07/ps4mount",
-      "details_url": "https://github.com/gasb07/ps4mount/releases/tag/v0.6.0"
+      "details_url": "https://github.com/gasb07/ps4mount/releases/tag/v0.8.0"
     },
     {
       "id": "ezremote-server",
