@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (46 ELF entries)
+## Included payloads (47 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -79,6 +79,10 @@ All download links in [payloads.json](payloads.json) point directly to official 
 ### Haul (Public beta)
 
 - [Haul](https://github.com/Dang3rZone/Haul) — `haul.elf`; game and file manager across internal, M.2, extended and USB storage. **Back up important data before moving files; moving loader-registered games can affect launchability.**
+
+### OnionHEN-NG (Stable Hotfix 4)
+
+- [OnionHEN-NG](https://github.com/kadorna1/onionHEN-NG/releases/tag/1.0.0-h4) — `OnionHEN.elf`; integrated PS5 HEN/Toolbox and embedded kstuff-ng v1.04. Upstream kstuff-ng claims firmware 1.00–13.60, but a compatible kernel exploit and ELF loader are still required. **Load only `OnionHEN.elf` for normal startup; release assets `elfldr-ps5.elf` and `kstuff.elf` are optional fallbacks, not extra payloads to stack. Do not run alongside etaHEN, CheatRunner, PHU Tools, YonCore or Kylin Core.** Plugin API v0.0.3 is required for plugins; verify firmware and back up saves before system-level modifications.
 
 ## Automatic updates
 
