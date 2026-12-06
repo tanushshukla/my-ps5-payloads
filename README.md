@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (47 ELF entries)
+## Included payloads (48 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -83,6 +83,10 @@ All download links in [payloads.json](payloads.json) point directly to official 
 ### OnionHEN-NG (Stable Hotfix 4)
 
 - [OnionHEN-NG](https://github.com/kadorna1/onionHEN-NG/releases/tag/1.0.0-h4) — `OnionHEN.elf`; integrated PS5 HEN/Toolbox and embedded kstuff-ng v1.04. Upstream kstuff-ng claims firmware 1.00–13.60, but a compatible kernel exploit and ELF loader are still required. **Load only `OnionHEN.elf` for normal startup; release assets `elfldr-ps5.elf` and `kstuff.elf` are optional fallbacks, not extra payloads to stack. Do not run alongside etaHEN, CheatRunner, PHU Tools, YonCore or Kylin Core.** Plugin API v0.0.3 is required for plugins; verify firmware and back up saves before system-level modifications.
+
+### PSWloader (Windows 11 UEFI boot payload)
+
+- [PSWloader](https://github.com/mr-Native/PSWloader/releases/tag/v1.3.2) — `PSWloader.elf`; stable v1.3.2 payload boots native Windows 11 on compatible PS5 Fat, Slim or Pro via custom UEFI. **The ELF alone is not an installer:** a matching `pswloader-v*-Install-Files.zip`, official Windows 11 ISO, and separate M.2 SSD or USB target are required. Windows 11 **Pro, Enterprise or Education** is required (not Home); console needs compatible jailbreak/Payload Manager. **Back up files: upgrading from v1.2 or earlier to v1.3 requires reinstalling Windows; never delete the tiny PS5 GameOS reserved partitions.** Avoid running while kstuff or etaHEN is active. Stable releases are tracked automatically; newer prereleases are excluded.
 
 ## Automatic updates
 
