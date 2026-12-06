@@ -61,6 +61,7 @@ SOURCES = {
     "kstuff-ng": ("EchoStretch/kstuff-ng", r"kstuff\.elf"),
     "haul": ("Dang3rZone/Haul", r"haul\.elf"),
     "onionhen-ng": ("kadorna1/onionHEN-NG", r"OnionHEN\.elf"),
+    "pswloader": ("mr-Native/PSWloader", r"PSWloader\.elf"),
 }
 PS_CLOUD_REPOSITORY = "bc160201983/ps5-cloud-save"
 PRERELEASE_SOURCES = {"ps5-nzb-downloader", "shadowkraken"}
