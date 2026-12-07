@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (48 ELF entries)
+## Included payloads (49 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -87,6 +87,10 @@ All download links in [payloads.json](payloads.json) point directly to official 
 ### PSWloader (Windows 11 UEFI boot payload)
 
 - [PSWloader](https://github.com/mr-Native/PSWloader/releases/tag/v1.3.2) — `PSWloader.elf`; stable v1.3.2 payload boots native Windows 11 on compatible PS5 Fat, Slim or Pro via custom UEFI. **The ELF alone is not an installer:** a matching `pswloader-v*-Install-Files.zip`, official Windows 11 ISO, and separate M.2 SSD or USB target are required. Windows 11 **Pro, Enterprise or Education** is required (not Home); console needs compatible jailbreak/Payload Manager. **Back up files: upgrading from v1.2 or earlier to v1.3 requires reinstalling Windows; never delete the tiny PS5 GameOS reserved partitions.** Avoid running while kstuff or etaHEN is active. Stable releases are tracked automatically; newer prereleases are excluded.
+
+### PS5 Home Assistant (MQTT)
+
+- [PS5 Home Assistant](https://github.com/Marice/ps5-homeassistant/releases/tag/v0.3.0) — `ps5-homeassistant.elf`; v0.3.0 Home Assistant MQTT discovery, PS5 temperatures, FPS, game, power, storage and live trophy/download/game/storage events, TV notifications, plus optional game/payload launch and rest-mode/power-off controls. **Requires an MQTT broker and ps5-exporter v0.3.0+ for telemetry; ps5-signal is optional for lights/beeps. No TLS to the broker: keep MQTT on a trusted isolated LAN with a dedicated account/password.** Power controls are off by default; power-off ends the jailbreak and Home Assistant cannot wake a sleeping jailbroken PS5. Upstream has tested one PS5 Pro on firmware 13.60; other versions are unverified.
 
 ## Automatic updates
 
