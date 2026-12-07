@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (49 ELF entries)
+## Included payloads (51 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -91,6 +91,11 @@ All download links in [payloads.json](payloads.json) point directly to official 
 ### PS5 Home Assistant (MQTT)
 
 - [PS5 Home Assistant](https://github.com/Marice/ps5-homeassistant/releases/tag/v0.3.0) — `ps5-homeassistant.elf`; v0.3.0 Home Assistant MQTT discovery, PS5 temperatures, FPS, game, power, storage and live trophy/download/game/storage events, TV notifications, plus optional game/payload launch and rest-mode/power-off controls. **Requires an MQTT broker and ps5-exporter v0.3.0+ for telemetry; ps5-signal is optional for lights/beeps. No TLS to the broker: keep MQTT on a trusted isolated LAN with a dedicated account/password.** Power controls are off by default; power-off ends the jailbreak and Home Assistant cannot wake a sleeping jailbroken PS5. Upstream has tested one PS5 Pro on firmware 13.60; other versions are unverified.
+
+### Network game libraries and SMB/NFS shares
+
+- [Blackwire SMB](https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/tag/v0.3.0-beta.3) — `Blackwire.elf`; **prerelease v0.3.0-beta.3** for preparing supported PS5 games hosted on PC SMB shares, with local startup files, compressed-image support, and browser interface on port 5918. Requires active jailbreak/Kstuff, ShadowMountPlus, ELF loader and a trusted PC SMB share. **Only firmware 13.00-family has been tested; gameplay and Media shortcut opening are not confirmed for this exact release, and previous unexpected shutdowns remain unexplained.** Keep original PC files/backups, complete ongoing operations and stop the old resident before replacing it; only load one Blackwire process at once. The updater follows official prereleases because no stable release exists.
+- [PS5 Network Mounting](https://github.com/sweenyxsky-oss/PS5-Network-Mounting/releases/tag/v2.1.0) — `PS5NetworkMounting-v2.1.0.elf`; **stable v2.1.0**, read-only SMB2/3 and NFS shares exposed at `/hostapp` **inside this payload's process only**. **Not a kernel or system-wide filesystem mount**: PS5 games, home screen and other homebrew cannot access the share directly. Web control panel/API defaults to port 18080 on all network interfaces; keep it on a trusted LAN and protect share credentials. The updater follows stable releases and accepts either versioned or unversioned official ELF filenames.
 
 ## Automatic updates
 
