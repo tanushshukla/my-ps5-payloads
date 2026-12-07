@@ -688,6 +688,34 @@
       "author": "Marice",
       "source": "https://github.com/Marice/ps5-homeassistant",
       "details_url": "https://github.com/Marice/ps5-homeassistant/releases/tag/v0.3.0"
+    },
+    {
+      "id": "blackwire-smb",
+      "name": "Blackwire SMB",
+      "filename": "Blackwire.elf",
+      "url": "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/download/v0.3.0-beta.3/Blackwire.elf",
+      "description": "Experimental beta PS5 game streaming/preparation utility: runs supported PS5 game content from ordinary PC SMB shares while retaining essential startup files on the console. Supports extracted game folders and supported compressed PFS/PFSC/contiguous exFAT images; browser UI port 5918. Requires a working jailbroken PS5 with Kstuff, ShadowMountPlus, ELF loader, and an accessible SMB share on an awake PC. Tested only on PS5 firmware 13.00-family; physical Media shortcut opening and gameplay are not confirmed on this exact release, and earlier unexpected poweroffs remain unexplained. Keep backups and original games, finish active operations before changing versions, and stop the previous running Blackwire process: only one resident at a time. Keep SMB credentials and browser UI confined to a trusted LAN. All published releases are prereleases; tracks the newest official prerelease.",
+      "version": "v0.3.0-beta.3",
+      "last_update": "2026-10-28",
+      "category": "Network",
+      "checksum": "8cebe80fa2510b581df5fa2602ce42bacdccc61cae82a21b3e699954248352a7",
+      "author": "XXD3V3L0P3RXX",
+      "source": "https://github.com/XXD3V3L0P3RXX/BlackwireSMB",
+      "details_url": "https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/tag/v0.3.0-beta.3"
+    },
+    {
+      "id": "ps5-network-mounting",
+      "name": "PS5 Network Mounting",
+      "filename": "PS5NetworkMounting-v2.1.0.elf",
+      "url": "https://github.com/sweenyxsky-oss/PS5-Network-Mounting/releases/download/v2.1.0/PS5NetworkMounting-v2.1.0.elf",
+      "description": "Read-only in-process SMB2/SMB3 and NFS (v3 with v4 fallback) network share client for a compatible jailbroken PS5. Serves files at /hostapp only to code running inside this payload; NOT a system-wide kernel/FUSE mount, so games, home screen and other homebrew cannot see the share. Includes HTTP control panel/API listening by default on all interfaces on port 18080; restrict to trusted LAN and protect SMB credentials. No writes to remote shares; supports custom network ports and a PS5 browser/home-screen control-panel shortcut. Requires a working ELF loader and reachable NFS or SMB server.",
+      "version": "v2.1.0",
+      "last_update": "2026-11-04",
+      "category": "Network",
+      "checksum": "b682aeca0f95271540ebca049ed2523dec9caaeb837edd6fba17969df72bfd02",
+      "author": "sweenyxsky-oss",
+      "source": "https://github.com/sweenyxsky-oss/PS5-Network-Mounting",
+      "details_url": "https://github.com/sweenyxsky-oss/PS5-Network-Mounting/releases/tag/v2.1.0"
     }
   ]
 }
