@@ -63,9 +63,11 @@ SOURCES = {
     "onionhen-ng": ("kadorna1/onionHEN-NG", r"OnionHEN\.elf"),
     "pswloader": ("mr-Native/PSWloader", r"PSWloader\.elf"),
     "ps5-homeassistant": ("Marice/ps5-homeassistant", r"ps5-homeassistant\.elf"),
+    "blackwire-smb": ("XXD3V3L0P3RXX/BlackwireSMB", r"Blackwire\.elf"),
+    "ps5-network-mounting": ("sweenyxsky-oss/PS5-Network-Mounting", r"PS5NetworkMounting(?:-v[\da-z._-]+)?\.elf"),
 }
 PS_CLOUD_REPOSITORY = "bc160201983/ps5-cloud-save"
-PRERELEASE_SOURCES = {"ps5-nzb-downloader", "shadowkraken"}
+PRERELEASE_SOURCES = {"ps5-nzb-downloader", "shadowkraken", "blackwire-smb"}
 MAX_BINARY_SIZE = 512 * 1024 * 1024
 
 
