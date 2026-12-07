@@ -674,6 +674,20 @@
       "author": "mr-Native",
       "source": "https://github.com/mr-Native/PSWloader",
       "details_url": "https://github.com/mr-Native/PSWloader/releases/tag/v1.3.2"
+    },
+    {
+      "id": "ps5-homeassistant",
+      "name": "PS5 Home Assistant",
+      "filename": "ps5-homeassistant.elf",
+      "url": "https://github.com/Marice/ps5-homeassistant/releases/download/v0.3.0/ps5-homeassistant.elf",
+      "description": "Runs on a jailbroken PS5 and publishes PS5 sensors, game state, trophy/download/game/storage events and console control entities to Home Assistant via MQTT discovery. Needs Home Assistant or equivalent MQTT broker, ps5-exporter v0.3.0+ for telemetry, and optional ps5-signal for light/beeper controls. Supports TV notifications, optional rest mode/power-off (disabled by default), and controlled payload/game launch. SECURITY: MQTT has no TLS; use a trusted isolated home network and a separate broker account with a strong password. Power off ends the jailbreak; Home Assistant cannot wake the jailbroken console. Tested by the developer on one PS5 Pro firmware 13.60; other firmware not verified.",
+      "version": "v0.3.0",
+      "last_update": "2026-10-23",
+      "category": "Network",
+      "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
+      "author": "Marice",
+      "source": "https://github.com/Marice/ps5-homeassistant",
+      "details_url": "https://github.com/Marice/ps5-homeassistant/releases/tag/v0.3.0"
     }
   ]
 }
