@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (51 ELF entries)
+## Included payloads (52 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -96,6 +96,10 @@ All download links in [payloads.json](payloads.json) point directly to official 
 
 - [Blackwire SMB](https://github.com/XXD3V3L0P3RXX/BlackwireSMB/releases/tag/v0.3.0-beta.3) — `Blackwire.elf`; **prerelease v0.3.0-beta.3** for preparing supported PS5 games hosted on PC SMB shares, with local startup files, compressed-image support, and browser interface on port 5918. Requires active jailbreak/Kstuff, ShadowMountPlus, ELF loader and a trusted PC SMB share. **Only firmware 13.00-family has been tested; gameplay and Media shortcut opening are not confirmed for this exact release, and previous unexpected shutdowns remain unexplained.** Keep original PC files/backups, complete ongoing operations and stop the old resident before replacing it; only load one Blackwire process at once. The updater follows official prereleases because no stable release exists.
 - [PS5 Network Mounting](https://github.com/sweenyxsky-oss/PS5-Network-Mounting/releases/tag/v2.1.0) — `PS5NetworkMounting-v2.1.0.elf`; **stable v2.1.0**, read-only SMB2/3 and NFS shares exposed at `/hostapp` **inside this payload's process only**. **Not a kernel or system-wide filesystem mount**: PS5 games, home screen and other homebrew cannot access the share directly. Web control panel/API defaults to port 18080 on all network interfaces; keep it on a trusted LAN and protect share credentials. The updater follows stable releases and accepts either versioned or unversioned official ELF filenames.
+
+### PatchDL
+
+- [PatchDL](https://github.com/knutwurst/ps5-patchdl) — `patchdl_0.3.15.elf`; official PS4/PS5 game updates, firmware-aware patch selection, resumable downloads and downgrades. Claimed firmware 1.00–13.60; tested on 11.60 and 13.60. **Back up saves before downgrading; newer saves may not load on older versions. Game replacement can remove an installed game before reinstalling.** Disc and PlayStation Store games only; trusted LAN web UI on port 12880.
 
 ## Automatic updates
 
