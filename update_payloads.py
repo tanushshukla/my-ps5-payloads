@@ -60,6 +60,7 @@ SOURCES = {
     "lpz-framegen": ("Lilpez/LPZ-Framegen", r"lpz_framegen\.elf"),
     "kstuff-ng": ("EchoStretch/kstuff-ng", r"kstuff\.elf"),
     "haul": ("Dang3rZone/Haul", r"haul\.elf"),
+    "ps5-patchdl": ("knutwurst/ps5-patchdl", r"patchdl_[\da-z._-]+\.elf"),
     "onionhen-ng": ("kadorna1/onionHEN-NG", r"OnionHEN\.elf"),
     "pswloader": ("mr-Native/PSWloader", r"PSWloader\.elf"),
     "ps5-homeassistant": ("Marice/ps5-homeassistant", r"ps5-homeassistant\.elf"),
