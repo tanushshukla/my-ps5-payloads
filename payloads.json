@@ -716,6 +716,20 @@
       "author": "sweenyxsky-oss",
       "source": "https://github.com/sweenyxsky-oss/PS5-Network-Mounting",
       "details_url": "https://github.com/sweenyxsky-oss/PS5-Network-Mounting/releases/tag/v2.1.0"
+    },
+    {
+      "id": "ps5-patchdl",
+      "name": "PatchDL",
+      "filename": "patchdl_0.3.15.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "description": "Downloads and installs official unmodified PS4/PS5 game updates from Sony for installed disc or PlayStation Store games. Firmware-aware patch selection, parallel/resumable downloads, downgrades and browser UI on port 12880. Claimed firmware 1.00–13.60; tested on 11.60 and 13.60. Requires compatible ELF loader. Back up saves before downgrading; newer saves may not load on older game versions. Game replacement can remove the installed game before reinstalling. Use trusted LAN; does not update system software or support unsigned packages.",
+      "version": "v0.3.15",
+      "last_update": "2026-12-10",
+      "category": "Utilities & Tools",
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
+      "author": "knutwurst",
+      "source": "https://github.com/knutwurst/ps5-patchdl",
+      "details_url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.15"
     }
   ]
 }
