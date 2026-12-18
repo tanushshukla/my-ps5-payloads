@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (52 ELF entries)
+## Included payloads (75 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -100,6 +100,30 @@ All download links in [payloads.json](payloads.json) point directly to official 
 ### PatchDL
 
 - [PatchDL](https://github.com/knutwurst/ps5-patchdl) — `patchdl_0.3.15.elf`; official PS4/PS5 game updates, firmware-aware patch selection, resumable downloads and downgrades. Claimed firmware 1.00–13.60; tested on 11.60 and 13.60. **Back up saves before downgrading; newer saves may not load on older versions. Game replacement can remove an installed game before reinstalling.** Disc and PlayStation Store games only; trusted LAN web UI on port 12880.
+
+### GTA VI mods, trainers and controller support (December 2026)
+
+All entries below are **official GitHub release ELF assets**. In most cases they require GTA VI **PPSA38500, game version 01.002.001**, a jailbroken PS5 and an ELF loader. **Do not launch multiple mod menus, camera hookers, custom-radio payloads or frame-generation mods simultaneously** unless their authors explicitly document compatibility. Back up saves before experimenting. Listing does not mean we independently console-tested an ELF.
+
+- [GTA VI Real Car Names](https://github.com/haki6661/gta6-carnames) — `gta6-carnames.elf`: replaces fictional car names in English and German. **Early and only partially tested on FW 9.60.** Same release also includes `gta6-carnames-undo.elf` (revert changes) and `gta6-carnames-probe.elf` (read-only checks).
+- [GTA VI Blinkers](https://github.com/haki6661/gta6-blinker) — `gta6-blinker.elf`: turn signals follow GPS navigation, firmware 9.60 tested.
+- [GTA VI Flying Cars](https://github.com/gabeparra/gta6-flying-cars) — `gta6-flying-cars.elf`: RIPAZHA-style flying-car handling in offline free roam.
+- [GTA VI Weather Fix](https://github.com/lowbit/ps5-gta6-weather) — `gta6weather.elf`: repairs stuck seasons and weather.
+- [GTA VI Water Sun Fix](https://github.com/Diner0l/GTA6-Water-Sun-Fix) — `watersun.elf`: avoids over-bright sun reflection in overcast weather.
+- [Vice Mod Menu](https://github.com/Kuroosh/vice-mod-menu-ps5) — `Vice_Mod_Menu.elf`: vehicle spawner, cheats and weather/time controls; tested FW 12.20 and 13.60.
+- [GrandTheftMenu](https://github.com/APOTHEKKER/GrandTheftMenu) — `GTM_Loader.elf` (with bundled ViceTuner) **or** `GTM.elf` (menu only): **choose only one**; offline Story Mode.
+- [GTA VI Mouse/Keyboard Mod](https://github.com/PhialsBasement/gta6-mnk-mod) — `ps5repl.elf`: PS5 memory bridge; requires the project's companion Linux/chiaki-ng setup.
+- [Amalgam Frame Generation](https://github.com/amithm3/amalgam) — `amalgam.elf`: **requires a private `lossless.pack` generated from an owned copy of Lossless Scaling**. Do not stack with other frame-generation payloads.
+- [GTA VI Web Menu](https://github.com/firmanjml/gta6-web-menu) — versioned `gta6-web-menu-*.elf`: web-based story-mode menu, requires ps5debug-NG. v0.3.1 has reported console use; newer features may be experimental.
+- [GTA VI Spotify Radio](https://github.com/NEKOSAIKO/GTA6-Spotify-Radio) — `vi-spotify.elf`: **requires VI-Patch v1.9.5+ and a Windows companion application**.
+- [CompletionistVI](https://github.com/bigFloofster/completionistVI) — versioned `CompletionistVI-PS5-*.elf`: read-only story completion tracker; requires ps5debug; tested on one FW 13.60 console.
+- [Vice Suite](https://github.com/voidgrain/vice-suite) — `ViceSuiteAutoLoader.elf`: auto-attaching story-mode menu. Requires separate kstuff/etaHEN and ps5debug setup; tested FW 13.40.
+- [GTA VI Raw Aim and Gyro](https://github.com/soldsawn/ps5-gta6-rawaim) — `ps5-gta6-gyro.elf` (DualSense direct gyro aiming and steering) and `ps5-kbm-bridge-rawaim.elf` (keyboard/mouse bridge).
+- [GTA6-FM](https://github.com/mastersword64/GTA6-FM) — `gta6fm.elf`: custom internet/local radio. Avoid simultaneous Custom Radio controllers without documented compatibility.
+- [FruitBasket](https://github.com/hadobedo/FruitBasket) — `FruitBasket.elf`: third-party app manager inside GTA VI's iFruit phone.
+- [GTA VI Web Trainer](https://github.com/deFIATer/GTA6-PS5-Web-Trainer) — `GTA6WebTrainer.elf`: offline trainer; requires compatible ps5debug-NG.
+- [PS5 Control Hub](https://github.com/coru182/PS5-Control-Hub) — versioned `ps5-control-hub-v*.elf`: PS5 controller/keyboard/mouse support with GTA VI raw aiming and mixed per-firmware testing.
+- [WheelSupport](https://github.com/Shadow1363/WheelSupport) — `wheelpad.elf`: presents a Logitech G29 racing wheel as a virtual DualSense to PS5 games.
 
 ## Automatic updates
 
