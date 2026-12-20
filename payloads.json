@@ -930,13 +930,13 @@
     {
       "id": "gta6-completionist",
       "name": "CompletionistVI (PS5)",
-      "filename": "CompletionistVI-PS5-v1.5.0.elf",
-      "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.5.0/CompletionistVI-PS5-v1.5.0.elf",
+      "filename": "CompletionistVI-PS5-v1.6.0.elf",
+      "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.6.0/CompletionistVI-PS5-v1.6.0.elf",
       "description": "GTA VI offline completion tracking and objectives menu; requires ps5debug, game 01.002.001; tested on one FW 13.60 console.",
-      "version": "v1.5.0",
+      "version": "v1.6.0",
       "last_update": "2026-12-20",
       "category": "Game Patches",
-      "checksum": "c1218ef2732689fa6baf1db13086c9ce1130b55f13080edeba7cd12e11b387b8",
+      "checksum": "01c19dabcbec707e0fc29babf4cded6a0549a4146b39ebd76f1ffcaaaad49a80",
       "author": "bigFloofster",
       "source": "https://github.com/bigFloofster/completionistVI",
       "details_url": "https://github.com/bigFloofster/completionistVI/releases/latest"
