@@ -65,6 +65,8 @@ SOURCES = {
     "pswloader": ("mr-Native/PSWloader", r"PSWloader\.elf"),
     "ps5-homeassistant": ("Marice/ps5-homeassistant", r"ps5-homeassistant\.elf"),
     "leonida-ee": ("lowbit/leonida-enhanced-edition", r"leonida-ee\.elf"),
+    "vicetuner": ("HSgod/ViceTuner", r"ViceTuner_v[\da-z._-]+\.elf"),
+    "ps5-vicefx": ("windystrife/ps5-vicefx", r"ps5-vicefx-[\da-z._-]+\.elf"),
     "blackwire-smb": ("XXD3V3L0P3RXX/BlackwireSMB", r"Blackwire\.elf"),
     "ps5-network-mounting": ("sweenyxsky-oss/PS5-Network-Mounting", r"PS5NetworkMounting(?:-v[\da-z._-]+)?\.elf"),
     "gta6-carnames": ("haki6661/gta6-carnames", r"gta6-carnames\.elf"),
