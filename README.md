@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (75 ELF entries)
+## Included payloads (76 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -124,6 +124,10 @@ All entries below are **official GitHub release ELF assets**. In most cases they
 - [GTA VI Web Trainer](https://github.com/deFIATer/GTA6-PS5-Web-Trainer) — `GTA6WebTrainer.elf`: offline trainer; requires compatible ps5debug-NG.
 - [PS5 Control Hub](https://github.com/coru182/PS5-Control-Hub) — versioned `ps5-control-hub-v*.elf`: PS5 controller/keyboard/mouse support with GTA VI raw aiming and mixed per-firmware testing.
 - [WheelSupport](https://github.com/Shadow1363/WheelSupport) — `wheelpad.elf`: presents a Logitech G29 racing wheel as a virtual DualSense to PS5 games.
+
+### Leonida Enhanced Edition (GTA VI patches)
+
+- [Leonida Enhanced Edition v3.2.0](https://github.com/lowbit/leonida-enhanced-edition/releases/tag/v3.2.0) — `leonida-ee.elf`; GTA VI game patches for versions `01.003.001` and `01.002.001`, with 60/40 FPS and 120 Hz options, weather/rain fixes, custom radio, camera controls, first-person sights, extra map markers and other quality-of-life options. **Version 3.2.0 was primarily tested on `PPSA38500`, base PS5 firmware 13.00. New v3.2.0 options are not tested on 01.002.001, and firmware/title coverage varies; protected PS Store copies on firmware 14 are unsupported.** Load **after kstuff and before starting GTA VI**, and close/restart the game when updating. **Remove other GTA VI patch payloads from autoload: only one GTA VI patch payload should run, except the specifically documented OpenLeonidaMenu companion.** Back up saves; some settings persist in saves and Uncensored-related items can be lost if loaded without the patch. Stable GitHub releases are checked automatically.
 
 ## Automatic updates
 
