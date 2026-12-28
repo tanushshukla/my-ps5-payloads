@@ -1052,6 +1052,20 @@
       "author": "Shadow1363",
       "source": "https://github.com/Shadow1363/WheelSupport",
       "details_url": "https://github.com/Shadow1363/WheelSupport/releases/latest"
+    },
+    {
+      "id": "leonida-ee",
+      "name": "Leonida Enhanced Edition",
+      "filename": "leonida-ee.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
+      "description": "Game-specific GTA VI 01.003.001/01.002.001 patch payload for jailbroken PS5: 60/40 FPS and 120 Hz options, weather and rain fixes, custom radio, first-person/freecam and image/quality-of-life tweaks through Settings > LEONIDA. For version 3.2.0, primary testing was on base PS5 firmware 13.00, PPSA38500; PPSA01547 01.003.001 had a shorter test. New v3.2.0 options and OpenLeonidaMenu on 01.002.001 are untested. Firmware/title compatibility varies; PS Store copies on firmware 14 with protected game code are unsupported. Load after kstuff and BEFORE starting GTA VI; close and restart the game when updating an older Leonida version. Do not run another GTA VI patch ELF concurrently (OpenLeonidaMenu is a documented exception if loaded in story mode). Some options change save/game state; back up saves and check upstream guidance before using Uncensored or persistent options.",
+      "version": "v3.2.0",
+      "last_update": "2026-12-27",
+      "category": "Game Patches",
+      "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c",
+      "author": "lowbit",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition",
+      "details_url": "https://github.com/lowbit/leonida-enhanced-edition/releases/tag/v3.2.0"
     }
   ]
 }
