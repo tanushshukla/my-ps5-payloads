@@ -1066,6 +1066,34 @@
       "author": "lowbit",
       "source": "https://github.com/lowbit/leonida-enhanced-edition",
       "details_url": "https://github.com/lowbit/leonida-enhanced-edition/releases/tag/v3.2.0"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "description": "All-in-one GTA VI PS5/PS5 Pro runtime tuner, FPS unlocker and optional frame generation with browser UI on port 6160. v2.4.4 enables XOM Data-Only mode for retail PSN/disc builds including unmapped updates, with supported live FPS cap 30/40/60, motion blur, LOD and graphics options and PS5 Pro PSSR render scale; Full Mode (decrypted FSELF/dump with compatible kstuff-ng/ElKerninoStuff) is required for frame generation, VRR LFC, 120 Hz output, camera FOV/ultrawide and additional rendering controls. Developer reports fixes for firmware 14.40/14.42; verify title/build and firmware compatibility before use. Do not load concurrently with other GTA VI FPS/frame-generation/graphics patch payloads without explicit upstream compatibility confirmation. Experimental memory patches can crash the game; back up saves and restrict web UI to trusted LAN.",
+      "version": "v2.4.4",
+      "last_update": "2026-12-26",
+      "category": "Game Patches",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "author": "HSgod",
+      "source": "https://github.com/HSgod/ViceTuner",
+      "details_url": "https://github.com/HSgod/ViceTuner/releases/tag/v2.4.4"
+    },
+    {
+      "id": "ps5-vicefx",
+      "name": "ViceFX for GTA VI",
+      "filename": "ps5-vicefx-1.1.2.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf",
+      "description": "GTA VI PS5/PS5 Pro graphics, frame-generation and trainer payload with resident auto-launcher. v1.1.2 supports 01.003.001 (PPSA38500/PPSA01547) and 01.002.001 (PPSA38500); other builds are refused. Requires jailbroken PS5 with kstuff running and ELF loader on port 9021; send once per jailbreak. Optional film lenses require the separate official lens-pack ZIP installed under /data; LSFG requires a separately owned compatible Lossless.dll (3.2.2.0 or 3.3, not 4.0). VI-Patch 1.9.5 patch data can be used within ViceFX, but do not run overlapping GTA VI patch/frame-generation ELFs simultaneously without confirmed compatibility. Testing of the exact release on hardware was limited to base PS5 FW 10.40 PPSA01547 01.003.001, with other combinations partly untested; known crash on some firmware 14.10 setups and unexplained shutdown reports. Back up saves before trainer/wanted-level modifications. Close the game before updating.",
+      "version": "v1.1.2",
+      "last_update": "2026-12-24",
+      "category": "Game Patches",
+      "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461",
+      "author": "windystrife",
+      "source": "https://github.com/windystrife/ps5-vicefx",
+      "details_url": "https://github.com/windystrife/ps5-vicefx/releases/tag/v1.1.2"
     }
   ]
 }
