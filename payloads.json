@@ -904,7 +904,7 @@
       "name": "GTA VI Web Menu",
       "filename": "gta6-web-menu-0.3.1.elf",
       "url": "https://github.com/firmanjml/gta6-web-menu/releases/download/v0.3.1/gta6-web-menu-0.3.1.elf",
-      "description": "GTA VI 01.002.001 offline mod menu controlled from a phone browser at port 8744. Requires ps5debug-NG and compatible firmware.",
+      "description": "GTA VI story-mode-only trainer and phone-controlled web menu for PPSA38500 version 01.002.001. Latest stable v0.3.1 is reported working on a physical PS5 firmware 10.60 with ps5debug-NG 1.3.2; newer v0.4.0 is a prerelease and not yet console-tested. Start GTA VI story mode, load ps5debug-NG, send the ELF via payload loader port 9021, then open the web UI at http://<PS5-IP>:8744. Offers vehicle spawn, weapon grants (43 verified standalone mappings), ped controls, wanted levels, weather/time and experimental cash HUD update; some actions can fail or crash the game. Game changes may affect saves: back up before using and stay offline. Browser UI and ps5debug are accessible to other devices on the LAN without authentication: use a trusted isolated network and never expose ports to the internet. Avoid overlapping GTA VI patch/trainer payloads unless confirmed compatible.",
       "version": "v0.3.1",
       "last_update": "2026-11-30",
       "category": "Game Patches",
