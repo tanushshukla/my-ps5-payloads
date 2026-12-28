@@ -64,6 +64,7 @@ SOURCES = {
     "onionhen-ng": ("kadorna1/onionHEN-NG", r"OnionHEN\.elf"),
     "pswloader": ("mr-Native/PSWloader", r"PSWloader\.elf"),
     "ps5-homeassistant": ("Marice/ps5-homeassistant", r"ps5-homeassistant\.elf"),
+    "leonida-ee": ("lowbit/leonida-enhanced-edition", r"leonida-ee\.elf"),
     "blackwire-smb": ("XXD3V3L0P3RXX/BlackwireSMB", r"Blackwire\.elf"),
     "ps5-network-mounting": ("sweenyxsky-oss/PS5-Network-Mounting", r"PS5NetworkMounting(?:-v[\da-z._-]+)?\.elf"),
     "gta6-carnames": ("haki6661/gta6-carnames", r"gta6-carnames\.elf"),
