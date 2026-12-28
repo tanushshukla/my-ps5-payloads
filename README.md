@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (76 ELF entries)
+## Included payloads (78 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -128,6 +128,13 @@ All entries below are **official GitHub release ELF assets**. In most cases they
 ### Leonida Enhanced Edition (GTA VI patches)
 
 - [Leonida Enhanced Edition v3.2.0](https://github.com/lowbit/leonida-enhanced-edition/releases/tag/v3.2.0) — `leonida-ee.elf`; GTA VI game patches for versions `01.003.001` and `01.002.001`, with 60/40 FPS and 120 Hz options, weather/rain fixes, custom radio, camera controls, first-person sights, extra map markers and other quality-of-life options. **Version 3.2.0 was primarily tested on `PPSA38500`, base PS5 firmware 13.00. New v3.2.0 options are not tested on 01.002.001, and firmware/title coverage varies; protected PS Store copies on firmware 14 are unsupported.** Load **after kstuff and before starting GTA VI**, and close/restart the game when updating. **Remove other GTA VI patch payloads from autoload: only one GTA VI patch payload should run, except the specifically documented OpenLeonidaMenu companion.** Back up saves; some settings persist in saves and Uncensored-related items can be lost if loaded without the patch. Stable GitHub releases are checked automatically.
+
+### ViceTuner and ViceFX (GTA VI performance and visuals)
+
+- [ViceTuner v2.4.4](https://github.com/HSgod/ViceTuner/releases/tag/v2.4.4) — `ViceTuner_v2.4.4.elf`; GTA VI FPS/graphics tuner, browser control panel on port 6160, 30/40/60 FPS controls and live render settings in retail XOM Data-Only mode. **Frame generation, VRR LFC, 120 Hz, ultrawide and FOV require Full Mode with a compatible decrypted game/FSELF and kstuff-ng or ElKerninoStuff.** Developer reports firmware 14.40/14.42 improvements. Experimental in-memory modifications; verify your firmware and GTA VI title/version, back up saves and limit the web UI to a trusted LAN.
+- [ViceFX v1.1.2](https://github.com/windystrife/ps5-vicefx/releases/tag/v1.1.2) — `ps5-vicefx-1.1.2.elf`; resident GTA VI frame generation, visual effects, trainer and VI-Patch file integration. Supports `01.003.001` (`PPSA38500`/`PPSA01547`) and `01.002.001` (`PPSA38500`). Requires active kstuff and ELF loader port 9021. **Lens pack is a separate ZIP; LSFG requires an independently obtained `Lossless.dll` version 3.2.2.0 or 3.3, not 4.0.** Physical testing of this exact ELF is limited; a firmware 14.10 frame-generation crash and unexplained console shutdowns have been reported. Back up saves and close GTA VI when updating. Stable releases are tracked; newer test prereleases are excluded.
+
+**Avoid stacking independent GTA VI FPS unlock, frame-generation and visual-patch ELFs (including Leonida, ViceTuner and ViceFX) without explicit compatibility confirmation from the developers.** Overlapping patches can destabilize the game or console; test one configuration at a time.
 
 ## Automatic updates
 
