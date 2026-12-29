@@ -146,13 +146,13 @@
     {
       "id": "unified-autoloader",
       "name": "PS5 Unified Autoloader",
-      "filename": "ps5-unified-autoloader-v0.1.8-eb06156.elf",
-      "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.8-eb06156/ps5-unified-autoloader-v0.1.8-eb06156.elf",
+      "filename": "ps5-unified-autoloader-v0.1.9-e026df9.elf",
+      "url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/download/v0.1.9-e026df9/ps5-unified-autoloader-v0.1.9-e026df9.elf",
       "description": "Automates launch of configured payloads during jailbreak chains; intended for startup-chain integration, not routine manual launch.",
-      "version": "v0.1.8-eb06156",
-      "last_update": "2026-12-07",
+      "version": "v0.1.9-e026df9",
+      "last_update": "2026-12-28",
       "category": "System & Jailbreak",
-      "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1",
+      "checksum": "3fccf9a57b2607950806f3c28da5e03eb91e6904e150fa49266e5ac052d4f024",
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-unified-autoloader",
       "details_url": "https://github.com/itsPLK/ps5-unified-autoloader/releases/latest"
