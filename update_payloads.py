@@ -21,6 +21,7 @@ SOURCES = {
     "orbit-store": ("saawant12/orbit-store-ps5", r"orbit_store\.elf"),
     "blackbox": ("D3ATHLY/blackbox", r"blackbox\.elf"),
     "hyperhen": ("Michele-M-Media/HYPERHEN", r"HyperHEN[-_]v\d+(?:[._]\d+)+\.elf"),
+    "ps5-db-restore": ("Maleficent-Fee-6131/ps5-db-restore", r"ps5_db_restore\.elf"),
     "restore_pm": ("KINGDKAK/RESTORE_PM", r"RESTORE_PM\.elf"),
     "liveshell": ("ZiZc3/LiveShell", r"liveshell\.elf"),
     "kura-loader": ("NookieAI/kura", r"kura-loader-ps5\.elf"),

@@ -10,7 +10,7 @@ Open **Payload Manager → Settings → Manage Sources → Add Source** and past
 https://raw.githubusercontent.com/tanushshukla/my-ps5-payloads/main/payloads.json
 ```
 
-## Included payloads (78 ELF entries)
+## Included payloads (79 ELF entries)
 
 All download links in [payloads.json](payloads.json) point directly to official third-party GitHub releases, with SHA-256 checksums. No ELF binaries are mirrored here.
 
@@ -135,6 +135,10 @@ All entries below are **official GitHub release ELF assets**. In most cases they
 - [ViceFX v1.1.2](https://github.com/windystrife/ps5-vicefx/releases/tag/v1.1.2) — `ps5-vicefx-1.1.2.elf`; resident GTA VI frame generation, visual effects, trainer and VI-Patch file integration. Supports `01.003.001` (`PPSA38500`/`PPSA01547`) and `01.002.001` (`PPSA38500`). Requires active kstuff and ELF loader port 9021. **Lens pack is a separate ZIP; LSFG requires an independently obtained `Lossless.dll` version 3.2.2.0 or 3.3, not 4.0.** Physical testing of this exact ELF is limited; a firmware 14.10 frame-generation crash and unexplained console shutdowns have been reported. Back up saves and close GTA VI when updating. Stable releases are tracked; newer test prereleases are excluded.
 
 **Avoid stacking independent GTA VI FPS unlock, frame-generation and visual-patch ELFs (including Leonida, ViceTuner and ViceFX) without explicit compatibility confirmation from the developers.** Overlapping patches can destabilize the game or console; test one configuration at a time.
+
+### PS5 DB Restore
+
+[PS5 DB Restore](https://github.com/Maleficent-Fee-6131/ps5-db-restore) (`ps5_db_restore.elf`) restores missing home screen entries after a database rebuild. **It writes to both game databases on launch.** Keep the backups under `/data/ps5upload/dbcopy/`. The developer verified M.2 fPKG recovery on firmware 14.42. In v0.1.0, folder and exFAT image recovery remains untested on hardware. Launching those titles requires ShadowMount+ or equivalent.
 
 ## Automatic updates
 

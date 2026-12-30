@@ -1094,6 +1094,20 @@
       "author": "windystrife",
       "source": "https://github.com/windystrife/ps5-vicefx",
       "details_url": "https://github.com/windystrife/ps5-vicefx/releases/tag/v1.1.2"
+    },
+    {
+      "id": "ps5-db-restore",
+      "name": "PS5 DB Restore",
+      "filename": "ps5_db_restore.elf",
+      "url": "https://github.com/Maleficent-Fee-6131/ps5-db-restore/releases/download/v0.1.0/ps5_db_restore.elf",
+      "description": "Restores missing PS5 home screen entries after a database rebuild. Writes app.db and appinfo.db on launch. Keep the backups in /data/ps5upload/dbcopy/. The developer verified M.2 fPKG recovery on FW 14.42. Folder and exFAT image recovery is untested on hardware in v0.1.0 and requires ShadowMount+ or equivalent for launch. Requires a jailbroken PS5 and kstuff or kstuff-ng to launch fPKGs.",
+      "version": "v0.1.0",
+      "last_update": "2026-12-29",
+      "category": "Utilities & Tools",
+      "checksum": "448d4ec186dc3d735908a2cc98553ed8d827032f7e191064da4e3a2c5f912534",
+      "author": "Maleficent-Fee-6131",
+      "source": "https://github.com/Maleficent-Fee-6131/ps5-db-restore",
+      "details_url": "https://github.com/Maleficent-Fee-6131/ps5-db-restore/releases"
     }
   ]
 }
