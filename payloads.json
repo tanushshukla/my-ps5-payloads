@@ -720,13 +720,13 @@
     {
       "id": "ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.21.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "filename": "patchdl_0.3.22.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
       "description": "Downloads and installs official unmodified PS4/PS5 game updates from Sony for installed disc or PlayStation Store games. Firmware-aware patch selection, parallel/resumable downloads, downgrades and browser UI on port 12880. Claimed firmware 1.00–13.60; tested on 11.60 and 13.60. Requires compatible ELF loader. Back up saves before downgrading; newer saves may not load on older game versions. Game replacement can remove the installed game before reinstalling. Use trusted LAN; does not update system software or support unsigned packages.",
-      "version": "v0.3.21",
-      "last_update": "2026-12-31",
+      "version": "v0.3.22",
+      "last_update": "2027-01-01",
       "category": "Utilities & Tools",
-      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
+      "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b",
       "author": "knutwurst",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "details_url": "https://github.com/knutwurst/ps5-patchdl/releases/tag/v0.3.15"
